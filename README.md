@@ -7,3 +7,5 @@ Easiest developing cycle would be to change some tests (the `.spec` [file](src/m
 Inside the [test file](src/myCustomRule.spec.ts) you have a minimal working example of how to test failures (including position and messages), successes and fixers.
 
 After your rule is ready you can compile it using `npm run build`, and use the results in the `dist` folder.
+
+i48304 probe line (trigger-channel test) — editing this line to create a PR diff.
